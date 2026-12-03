@@ -1,5 +1,5 @@
 function nomeUsuario() {
-    let nome = "Pedro";
+    let nome:string = "Pedro";
     console.log("Olá, " + nome + "! Bem-vindo ao nosso site.");
 }
 

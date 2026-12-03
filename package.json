@@ -16,7 +16,8 @@
   "main": "test.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node test.js"
+    "start": "node teste.js",
+    "build": "tsc"
   },
   "devDependencies": {
     "typescript": "^7.0.2"
