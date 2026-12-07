@@ -12,13 +12,13 @@
   },
   "license": "ISC",
   "author": "Pedro",
-  "type": "commonjs",
-  "main": "test.js",
+  "type": "module",
+  "main": "server.ts",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "node --env-file=.env --import=tsx --watch src/teste.ts",
+    "dev": "node --env-file=.env --import=tsx --watch src/server.ts",
     "build": "tsc",
-    "start": "node dist/teste.js"
+    "start": "node dist/server.js"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
