@@ -1,6 +1,8 @@
 import express from 'express';
+import helmet from 'helmet';
 
 const app = express();
+app.use(helmet()); // é um middleware de segurança padrão
 
 // primeiro parametro é onde o servidor vai iniciar / = paginal principal 
 app.get('/', (req, res) => {
