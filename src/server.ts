@@ -1,9 +1,12 @@
-import { createServer } from "node:http";  
+import express from 'express';
 
-const server = createServer((req, res) => {
-    res.end("Hello World");
+const app = express();
+
+// primeiro parametro é onde o servidor vai iniciar / = paginal principal 
+app.get('/', (req, res) => {
+    res.send("Hello world");
 });
 
-server.listen(3000, () => {
-    console.log("Server is running on http://localhost:3000");
+app.listen(3000, () => {
+    console.log("O servidor está rodando na porta 3000");
 });
