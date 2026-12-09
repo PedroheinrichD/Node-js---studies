@@ -19,11 +19,5 @@ router.get("/posts/2", (req, res) => {
     res.json({ title, body })
 });
 
-// rota dinamica
-router.get("/produtos/:id", (req, res) => {
-    const { id } = req.params
-    res.json({ name: "teclado XYZ", price: 90, id: id });
-})
-
 
 export default router;
