@@ -17,6 +17,21 @@ app.get('/', (req, res) => {
     res.json({ nome, idade }) // {"nome":"Pedro","idade":21}
 });
 
+// rota estatica estatica
+app.get("/posts/2", (req, res) => {
+    const title:string = "titulo do post"
+    const body:string = "corpor do post"
+
+    res.json({ title, body })
+});
+
+// rota dinamica
+app.get("/produtos/:id", (req, res) => {
+    const { id } = req.params
+    res.json({ name: "teclado XYZ", price: 90, id: id });
+})
+
+
 app.listen(3000, () => {
     console.log("O servidor está rodando na porta 3000");
 });
