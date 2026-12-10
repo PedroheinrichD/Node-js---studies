@@ -1,6 +1,10 @@
+// router main
 import express from "express";
+import routerProdutos from './produtos.js'
 
 const router = express.Router();
+router.use("/produtos", routerProdutos);
+
 
 //rotas
 // primeiro parametro é onde o servidor vai iniciar / = paginal principal 
