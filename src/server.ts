@@ -4,7 +4,7 @@ import express from 'express';
 import helmet from 'helmet';
 import path from 'path';
 import router from './routes/index.js';
-import { notFoundReq } from './routes/errorHandler.js';
+import { errorHandler, notFoundReq } from './routes/errorHandler.js';
 
 
 const app = express();
@@ -13,6 +13,7 @@ app.use(express.json()) // configurando para que retorne por padrao JSON
 
 app.use("/", router);
 app.use(notFoundReq);
+app.use(errorHandler);
 
 
 // Libera todos os arquivos da pasta public para serem acessados diretamente pela URL no navegador, sem precisar criar rotas manuais.
