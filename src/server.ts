@@ -4,7 +4,7 @@ import express from 'express';
 import helmet from 'helmet';
 import path from 'path';
 import router from './routes/index.js';
-import { errorHandler, notFoundReq } from './routes/errorHandler.js';
+import { errorHandler, notFoundReq } from './routes/errorhandler.js';
 
 
 const app = express();

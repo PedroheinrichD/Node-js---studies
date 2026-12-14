@@ -1,6 +1,7 @@
 // router main
 import express from "express";
 import routerProdutos from './produtos.js'
+import { verificarAcesso } from "../middlewares/auth.js";
 
 const router = express.Router();
 router.use("/produtos", routerProdutos);
@@ -15,12 +16,16 @@ router.get('/', (req, res) => {
     res.json({ nome, idade }) // {"nome":"Pedro","idade":21}
 });
 
-// rota estatica estatica
-router.get("/posts/2", (req, res) => {
-    const title:string = "titulo do post"
-    const body:string = "corpor do post"
+router.get("/ping", (req, res) => {
+    res.json({ pong: true })
+})
 
-    res.json({ title, body })
+// rota com verificação de token
+router.get("/post/user", verificarAcesso, (req, res) => {
+    const user:string = "Pedro Heinrich Alves Dias"
+    const password:string = "pedro123"
+
+    res.json({ user, password })
 });
 
 
