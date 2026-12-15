@@ -17,6 +17,7 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "node --env-file=.env --import=tsx --watch src/server.ts",
+    "file": "node --import=tsx --watch src/file.ts",
     "build": "tsc",
     "start": "node dist/server.js"
   },
